@@ -1,7 +1,7 @@
 Welcome to the vip-it wiki!
 
 ## Navigeer door deze wiki heen. 
-* 📝 [Debriefing]()
+* 📝 [Debriefing](https://github.com/DphnZwp/vip-it/wiki/Debriefing)
 * 📐 [Ontwerp]()
 * 👀 [Analyse](https://github.com/DphnZwp/vip-it/wiki/Analyse)
 * 🔨 [Bouwen]()
