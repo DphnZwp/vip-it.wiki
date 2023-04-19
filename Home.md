@@ -3,7 +3,7 @@ Welcome to the vip-it wiki!
 ## Navigeer door deze wiki heen. 
 * 📝 [Debriefing]()
 * 📐 [Ontwerp]()
-* 👀 [Analyse]()
+* 👀 [Analyse](https://github.com/DphnZwp/vip-it/wiki/Analyse)
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()
