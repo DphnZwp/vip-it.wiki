@@ -12,4 +12,5 @@ Hygraph CMS claims to be designed with accessibility in mind, including for user
 Additionally, Hygraph CMS allows users to add alternative text descriptions to images, which can help users with visual impairments understand the content of the images. This feature is important as screen readers used by blind users rely on alternative text to describe images and make them accessible. The ai that’s used for this is called [Text.ai](https://hygraph.com/docs/guides/integrations/connect-alttextai).
 
 **Lighthouse test Hygraph**
+
 ![image](https://user-images.githubusercontent.com/69635977/233026504-11095c45-8554-4cdc-ab10-738160b18ed3.png)
