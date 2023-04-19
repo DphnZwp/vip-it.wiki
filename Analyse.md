@@ -9,7 +9,4 @@ Een lighthouse-test uitgeoefend gericht op toegankelijk. De score van de test kw
 ### Hygraph analyse
 Hygraph CMS claims to be designed with accessibility in mind, including for users with visual impairments. The platform supports accessibility standards such as WCAG 2.0 and 2.1 and provides features such as keyboard navigation and high contrast mode, which can be beneficial for blind and visually impaired users.
 
-Additionally, Hygraph CMS allows users to add alternative text descriptions to images, which can help users with visual impairments understand the content of the images. This feature is important as screen readers used by blind users rely on alternative text to describe images and make them accessible. The ai that’s used for this is called Text.ai.
-
-**Bronnen**
-https://hygraph.com/docs/guides/integrations/connect-alttextai
+Additionally, Hygraph CMS allows users to add alternative text descriptions to images, which can help users with visual impairments understand the content of the images. This feature is important as screen readers used by blind users rely on alternative text to describe images and make them accessible. The ai that’s used for this is called [Text.ai](https://hygraph.com/docs/guides/integrations/connect-alttextai).
