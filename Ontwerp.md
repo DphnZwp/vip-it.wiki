@@ -8,5 +8,5 @@
 ## Over ons pagina
 ![Over ons](https://user-images.githubusercontent.com/69635977/235430024-c0fcf287-7183-4d09-b7f9-45a55a5ae875.png)
 
-Contact pagina
+## Contact pagina
 ![Contact](https://user-images.githubusercontent.com/69635977/235430031-bcaa9137-71ac-46bb-bd49-0c6e73b9d09d.png)
