@@ -15,6 +15,15 @@ Additionally, Hygraph CMS allows users to add alternative text descriptions to i
 
 ![image](https://user-images.githubusercontent.com/69635977/233026504-11095c45-8554-4cdc-ab10-738160b18ed3.png)
 
+### Prismic analyse
+Toegankelijkheids verbeter punten: 
+- Afbeeldingselementen hebben geen [alt]-kenmerken
+- De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende
+- <video>-elementen bevatten een <track>-element met [kind="captions"]
+
+**Lighthouse test Prismic**
+<img width="1177" alt="Schermafbeelding 2023-05-01 om 11 01 27" src="https://user-images.githubusercontent.com/90447045/235432472-52084abc-3feb-4fad-ae6f-7a567839c85a.png">
+
 
 ## MoSCoW
 CMS kiezen. Hygraph of Prismic. Testen met screenreader welke het beste is.
