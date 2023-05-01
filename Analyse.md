@@ -14,3 +14,24 @@ Additionally, Hygraph CMS allows users to add alternative text descriptions to i
 **Lighthouse test Hygraph**
 
 ![image](https://user-images.githubusercontent.com/69635977/233026504-11095c45-8554-4cdc-ab10-738160b18ed3.png)
+
+
+## MoSCoW
+CMS kiezen. Hygraph of Prismic. Testen met screenreader welke het beste is.
+De website misschien eerst zonder CMS maken in Sveltekit en daarna met CMS.
+### Must have
+- Toegankelijk
+- CMS testen met screenreader
+- Home pagina
+- Over ons pagina
+- Contact pagina
+- CMS data in website
+- Niveau AA
+### Should have
+We hebben hiervoor content nodig.
+- Aanmeld pagina
+- Informatie pagina over opleiding?? Denk aan toelatings eisen etc.
+### Could have
+- Styling aanpassen
+- Niveau AAA
+### Would have
