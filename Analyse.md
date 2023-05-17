@@ -24,6 +24,8 @@ Toegankelijkheids verbeter punten:
 **Lighthouse test Prismic**
 <img width="1177" alt="Schermafbeelding 2023-05-01 om 11 01 27" src="https://user-images.githubusercontent.com/90447045/235432472-52084abc-3feb-4fad-ae6f-7a567839c85a.png">
 
+# 11ty analyse
+11ty is een static site generator waarmee je markdown bestanden kan verteren naar een html website. Dit is een betere oplossing dan Hygraph en Prismic, omdat de opdrachtgever alleen de markdown bestanden hoeft te bewerken.
 
 ## MoSCoW
 CMS kiezen. Hygraph of Prismic. Testen met screenreader welke het beste is.
