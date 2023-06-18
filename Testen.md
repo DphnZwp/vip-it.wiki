@@ -4,7 +4,7 @@ Links hebben tekst nodig. Onze logo links hebben een afbeelding in de link in pl
 
 ## Tweede accessibility test
 ### De footer heeft een aria-label nodig
-Dus dat hebben we toegevoegd.
+Het was onduidelijk wanneer je bij de footer kwam met de screenreader. Dus we hebben een aria-label toegevoegd.
 
 ### Betere alts voor afbeeldingen
 De afbeeldingen zijn nu beter beschreven.
