@@ -22,7 +22,6 @@ De focus op de website VIP-IT ligt op toegankelijkheid en is gericht op gebruike
 Op 15 juni 2023, leveren wij een toegankelijke website.
 
 ## Randvoorwaarden
-- Refactor naar de JAM-stack
 - Toegankelijkheid
 - Headless CMS 
 
